@@ -1,21 +1,6 @@
 #include <string>
 #include <vector>
 
-void divisor_count() {
-    int n = 36;
-    int count = 0;
-    for (int d = 1; d <= n; ++d) {
-        if (n % d == 0) count += 1;
-    }
-    (void)count;
-}
-
-void small_factorial() {
-    int result = 1;
-    for (int i = 1; i <= 6; ++i) result *= i;
-    (void)result;
-}
-
 void vector_reverse() {
     std::vector<int> values;
     values.push_back(1);
@@ -37,15 +22,15 @@ void count_bits() {
 }
 
 extern "C" int lunar_compass();
-extern "C" void prime_thicket();
-extern "C" void brisk_delta();
+extern "C" void frost_ember();
+extern "C" void hidden_ripple();
+extern "C" void bright_bridge();
 
 int main() {
-    divisor_count();
-    small_factorial();
     vector_reverse();
     count_bits();
-    prime_thicket();
-    brisk_delta();
+    frost_ember();
+    hidden_ripple();
+    bright_bridge();
     return lunar_compass();
 }
